@@ -1,0 +1,145 @@
+id,name,cuisine,category,rating,price,image_url,description,restaurant,veg
+1,Butter Chicken,North Indian,Main Course,4.5,280,https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400&h=300&fit=crop,Creamy tomato-based curry with tender chicken pieces slow cooked in rich spices,Punjabi Dhaba,false
+2,Masala Dosa,South Indian,Breakfast,4.7,120,https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=400&h=300&fit=crop,Crispy golden rice crepe filled with spiced potato and served with sambar and chutney,Madras Kitchen,true
+3,Paneer Tikka,North Indian,Starter,4.3,220,https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=400&h=300&fit=crop,Marinated cottage cheese cubes grilled in tandoor with bell peppers and onions,Spice Garden,true
+4,Chicken Biryani,Hyderabadi,Main Course,4.8,320,https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&h=300&fit=crop,Aromatic basmati rice layered with spiced chicken and slow-cooked dum style,Biryani House,false
+5,Veg Biryani,Hyderabadi,Main Course,4.4,240,https://images.unsplash.com/photo-1596797038530-2c107229654b?w=400&h=300&fit=crop,Fragrant basmati rice cooked with mixed vegetables and whole spices dum style,Biryani House,true
+6,Margherita Pizza,Italian,Main Course,4.6,350,https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&h=300&fit=crop,Classic wood-fired pizza with tomato sauce fresh mozzarella and basil leaves,Pizza Palace,true
+7,Pepperoni Pizza,Italian,Main Course,4.5,420,https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400&h=300&fit=crop,Thin crust pizza loaded with spicy pepperoni slices and melted mozzarella cheese,Pizza Palace,false
+8,Idli Sambar,South Indian,Breakfast,4.6,80,https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=400&h=300&fit=crop,Soft steamed rice cakes served with tangy lentil soup and coconut chutney,Madras Kitchen,true
+9,Chole Bhature,North Indian,Main Course,4.4,160,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp9sDgnc95R8qzFrBHDJTpmaPTdYVHkr4OSQ&s,Spicy tangy chickpea curry served with deep-fried fluffy bread,Punjabi Dhaba,true
+10,Chicken Burger,American,Fast Food,4.2,199,https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop,Crispy fried chicken patty with lettuce tomato and special sauce in a brioche bun,Burger Hub,false
+11,Veg Burger,American,Fast Food,4.1,149,https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&h=300&fit=crop,Grilled veggie patty with cheese lettuce onion rings and special burger sauce,Burger Hub,true
+12,Pasta Arrabiata,Italian,Main Course,4.3,280,https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=400&h=300&fit=crop,Penne pasta in fiery tomato sauce with garlic chili flakes and fresh herbs,Pizza Palace,true
+13,Chocolate Brownie,Dessert,Dessert,4.9,120,https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=400&h=300&fit=crop,Warm fudgy chocolate brownie topped with a scoop of vanilla ice cream,Sweet Spot,true
+
+
+16,Chicken Shawarma,Middle Eastern,Fast Food,4.5,180,https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=400&h=300&fit=crop,Slow-roasted spiced chicken in flatbread with garlic sauce pickles and veggies,Shawarma Stop,false
+17,Pav Bhaji,Street Food,Snacks,4.6,120,https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400&h=300&fit=crop,Spiced mashed mixed vegetables cooked on griddle served with buttered bread rolls,Street Bites,true
+18,Samosa,Street Food,Snacks,4.4,40,https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop,Crispy deep-fried pastry stuffed with spiced potatoes and peas,Street Bites,true
+19,Hakka Noodles,Chinese,Main Course,4.3,180,https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&h=300&fit=crop,Stir-fried egg noodles tossed with vegetables soy sauce and chili vinegar,Dragon Wok,true
+20,Chicken Manchurian,Chinese,Starter,4.4,220,https://images.unsplash.com/photo-1617093727343-374698b1b08d?w=400&h=300&fit=crop,Crispy battered chicken balls in a sweet tangy spicy manchurian sauce,Dragon Wok,false
+21,Dal Makhani,North Indian,Main Course,4.6,180,https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400&h=300&fit=crop,Black lentils slow-cooked overnight in butter cream and aromatic spices,Punjabi Dhaba,true
+22,Palak Paneer,North Indian,Main Course,4.4,200,https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&h=300&fit=crop,Fresh cottage cheese cubes in smooth creamy spinach gravy with ginger and garlic,Spice Garden,true
+23,Mutton Rogan Josh,Kashmiri,Main Course,4.7,380,https://images.unsplash.com/photo-1574653853027-5382a3d23a15?w=400&h=300&fit=crop,Tender mutton slow-cooked in a rich Kashmiri red gravy with whole aromatic spices,Kashmir Kitchen,false
+24,Fish Curry,Coastal,Main Course,4.5,280,https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=400&h=300&fit=crop,Fresh fish cooked in tangy coconut milk curry with mustard seeds and curry leaves,Coastal Bites,false
+25,Prawn Masala,Coastal,Main Course,4.6,320,https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop,Juicy tiger prawns cooked in spiced onion tomato masala with coastal flavors,Coastal Bites,false
+26,Rava Idli,South Indian,Breakfast,4.3,90,https://images.unsplash.com/photo-1630383249896-424e482df921?w=400&h=300&fit=crop,Semolina idlis steamed with mustard seeds curry leaves and served with coconut chutney,Madras Kitchen,true
+
+
+
+
+31,Chicken Tikka Masala,North Indian,Main Course,4.6,300,https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400&h=300&fit=crop,Tandoor-grilled chicken in a rich creamy spiced tomato masala gravy,Spice Garden,false
+32,Kadai Paneer,North Indian,Main Course,4.4,220,https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&h=300&fit=crop,Paneer and bell peppers cooked in a robust kadai masala with whole spices,Spice Garden,true
+33,Aloo Gobi,North Indian,Main Course,4.2,160,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq3IBZHXwZzOm5nk0YJX7_gtiSBELKjgLWmw&s,Potato and cauliflower stir-fried with cumin turmeric and aromatic Indian spices,Punjabi Dhaba,true
+
+35,Chicken Korma,Mughlai,Main Course,4.5,320,https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&h=300&fit=crop,Tender chicken braised in a mild aromatic yogurt and nut-based Mughlai gravy,Mughal Feast,false
+36,Mutton Biryani,Hyderabadi,Main Course,4.9,420,https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&h=300&fit=crop,Succulent mutton pieces layered with fragrant saffron basmati rice cooked dum style,Biryani House,false
+37,Egg Biryani,Hyderabadi,Main Course,4.3,220,https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&h=300&fit=crop,Boiled eggs cooked in spiced biryani masala layered with aromatic basmati rice,Biryani House,false
+38,Schezwan Fried Rice,Chinese,Main Course,4.4,240,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPqwpjytBXa0NkE9hKPfb9MHgsM4h8pnfoQQ&s,Wok-tossed rice with shrimp egg vegetables soy sauce and sesame oil,Dragon Wok,false
+39,Veg Fried Rice,Chinese,Main Course,4.2,180,https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&h=300&fit=crop,Stir-fried rice with mixed vegetables and soy sauce tossed in high heat wok,Dragon Wok,true
+40,Chicken Fried Rice,Chinese,Main Course,4.4,220,https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&h=300&fit=crop,Wok-fried rice with chicken strips vegetables and flavored with soy and oyster sauce,Dragon Wok,false
+
+43,BBQ Chicken Pizza,Italian,Main Course,4.4,440,https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop,Smoky BBQ chicken on pizza with red onions mozzarella and tangy BBQ sauce base,Pizza Palace,false
+44,Pasta Carbonara,Italian,Main Course,4.5,320,https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400&h=300&fit=crop,Spaghetti tossed in creamy egg sauce with crispy bacon and parmesan cheese,Pizza Palace,false
+45,Lasagna,Italian,Main Course,4.6,380,https://images.unsplash.com/photo-1619895092538-128341789043?w=400&h=300&fit=crop,Layered pasta sheets with rich meat bolognese bechamel sauce and melted cheese,Pizza Palace,false
+
+47,Tiramisu,Italian,Dessert,4.8,180,https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&h=300&fit=crop,Classic Italian dessert with coffee-soaked ladyfingers layered with mascarpone cream,Sweet Spot,true
+48,Double Patty Burger,American,Fast Food,4.3,249,https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400&h=300&fit=crop,Two beef patties with cheddar cheese pickles onions ketchup in a sesame bun,Burger Hub,false
+49,Cheesy Fries,American,Fast Food,4.2,120,https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&h=300&fit=crop,Crispy golden fries loaded with melted cheddar cheese sauce and jalapenos,Burger Hub,true
+50,Hot Dog,American,Fast Food,4.0,130,https://images.unsplash.com/photo-1612392166886-ee8475b03af2?w=400&h=300&fit=crop,Beef sausage in a soft bun with mustard ketchup and relish,Burger Hub,false
+51,Chicken Wings,American,Starter,4.5,220,https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=400&h=300&fit=crop,Crispy fried chicken wings tossed in buffalo sauce served with ranch dip,Burger Hub,false
+52,Mutton Seekh Kebab,Mughlai,Starter,4.6,280,https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&h=300&fit=crop,Spiced minced mutton skewered and grilled in tandoor with mint chutney,Mughal Feast,false
+53,Chicken Seekh Kebab,Mughlai,Starter,4.5,240,https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&h=300&fit=crop,Minced chicken mixed with herbs spices and charcoal grilled on skewers,Mughal Feast,false
+54,Hara Bhara Kabab,North Indian,Starter,4.3,180,https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=300&fit=crop,Pan-fried green patties made from spinach peas and potatoes with Indian spices,Spice Garden,true
+55,Aloo Tikki,Street Food,Snacks,4.4,60,https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=400&h=300&fit=crop,Crispy spiced potato patties pan-fried and served with green and tamarind chutneys,Street Bites,true
+56,Bhel Puri,Street Food,Snacks,4.3,50,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu24-58VZzZtFGah6n8DoHQ6hqkP8TFSW4MA&s,Puffed rice mixed with vegetables chutneys sev and fresh coriander,Street Bites,true
+57,Pani Puri,Street Food,Snacks,4.7,50,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQShFSRKabGaW87As7lzKac-ijACd1-GbKH6Q&s,Crispy hollow puris filled with spiced potato and dunked in tangy flavored water,Street Bites,true
+58,Vada Pav,Street Food,Snacks,4.5,40,https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400&h=300&fit=crop,Spiced potato fritter stuffed in a bread roll with chutneys the Mumbai burger,Street Bites,true
+59,Dahi Puri,Street Food,Snacks,4.6,70,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVldytg7aGkt2eQ3d_FJ2ygspKQ4gjH9Y74QprzEqvDeku3lBXiHiNQoyftzb0j8MPKF1a9KBYHYmwL5yZTjVAZZCjQjlFJbj3pTMa4Ax-Ng&s=10,Crispy puris topped with yogurt chutneys sev and chaat masala,Street Bites,true
+60,Falafel Wrap,Middle Eastern,Fast Food,4.4,160,https://images.unsplash.com/photo-1561651823-34feb02250e4?w=400&h=300&fit=crop,Crispy chickpea falafel in flatbread with hummus salad and tahini sauce,Shawarma Stop,true
+61,Hummus Platter,Middle Eastern,Starter,4.5,180,https://images.unsplash.com/photo-1578020190125-f4f7c18bc9cb?w=400&h=300&fit=crop,Creamy chickpea hummus drizzled with olive oil paprika served with pita bread,Shawarma Stop,true
+62,Lamb Kebab,Middle Eastern,Starter,4.6,300,https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop,Spiced minced lamb patties grilled on skewers with herbs and served with salad,Shawarma Stop,false
+63,Vegetable Shawarma,Middle Eastern,Fast Food,4.3,150,https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=400&h=300&fit=crop,Grilled marinated vegetables in flatbread with garlic sauce and fresh salad,Shawarma Stop,true
+64,Ras Malai,Indian Dessert,Dessert,4.7,100,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpI86oX9zNxNjgLUTZVq_SZm-rFKQZb7oB9w&s,Soft cottage cheese dumplings soaked in saffron rose flavored sweetened milk,Sweet Spot,true
+
+68,Kulfi,Indian Dessert,Dessert,4.7,90,https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=400&h=300&fit=crop,Dense creamy frozen Indian ice cream flavored with pistachio mango or rose,Sweet Spot,true
+69,Strawberry Milkshake,Beverages,Drinks,4.5,100,https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&h=300&fit=crop,Thick blended milkshake with fresh strawberries milk and vanilla ice cream,Sweet Spot,true
+70,Cold Coffee,Beverages,Drinks,4.6,100,https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop,Chilled blended coffee with milk ice cream and chocolate syrup drizzle,Cafe Corner,true
+71,Masala Chai,Beverages,Drinks,4.8,40,https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=400&h=300&fit=crop,Spiced Indian tea brewed with ginger cardamom cinnamon and strong black tea,Street Bites,true
+72,Fresh Lime Soda,Beverages,Drinks,4.4,60,https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400&h=300&fit=crop,Chilled sparkling water with fresh lime juice sugar and mint leaves,Cafe Corner,true
+
+74,Chicken Caesar Salad,Continental,Salads,4.4,260,https://images.unsplash.com/photo-1580013759032-c96505e24c1f?w=400&h=300&fit=crop,Grilled chicken on romaine lettuce with caesar dressing croutons and parmesan,Cafe Corner,false
+75,Greek Salad,Continental,Salads,4.3,220,https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=300&fit=crop,Fresh cucumbers olives feta cheese tomatoes and onions with olive oil dressing,Cafe Corner,true
+76,Mushroom Soup,Continental,Soups,4.5,160,https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&h=300&fit=crop,Creamy blended mushroom soup with garlic cream and fresh thyme croutons on side,Cafe Corner,true
+77,Tomato Soup,Continental,Soups,4.3,140,https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?w=400&h=300&fit=crop,Velvety roasted tomato soup with basil cream swirl and garlic bread on side,Cafe Corner,true
+78,Chicken Noodle Soup,Continental,Soups,4.4,180,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsSPAyxoXMaha0BEJsEHQreu5u5Jz9oR5s9Q&s,Comforting broth with tender chicken noodles carrots celery and herbs,Cafe Corner,false
+79,Tandoori Chicken,North Indian,Starter,4.7,320,https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=400&h=300&fit=crop,Whole chicken legs marinated in yogurt and spices charred in a clay tandoor oven,Punjabi Dhaba,false
+
+81,Egg Curry,North Indian,Main Course,4.3,160,https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400&h=300&fit=crop,Hard-boiled eggs cooked in a spiced onion tomato gravy with garam masala,Punjabi Dhaba,false
+82,Aloo Paratha,North Indian,Breakfast,4.6,100,https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop,Whole wheat flatbread stuffed with spiced mashed potatoes served with butter and pickle,Punjabi Dhaba,true
+83,Gobi Paratha,North Indian,Breakfast,4.4,100,https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop,Whole wheat flatbread stuffed with seasoned grated cauliflower served with curd,Punjabi Dhaba,true
+84,Stuffed Capsicum,Continental,Main Course,4.2,240,https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=400&h=300&fit=crop,Bell peppers stuffed with spiced rice vegetables and cheese then baked golden,Cafe Corner,true
+85,Paneer Butter Masala,North Indian,Main Course,4.7,240,https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&h=300&fit=crop,Paneer cubes in a velvety butter and tomato cream sauce with mild aromatic spices,Spice Garden,true
+86,Mutton Keema,North Indian,Main Course,4.5,300,https://images.unsplash.com/photo-1574653853027-5382a3d23a15?w=400&h=300&fit=crop,Minced mutton cooked with onions tomatoes peas and robust Indian spices,Mughal Feast,false
+87,Chilli Chicken,Chinese,Starter,4.5,240,https://images.unsplash.com/photo-1617093727343-374698b1b08d?w=400&h=300&fit=crop,Crispy chicken stir-fried with onions capsicum green chili and soy chili sauce,Dragon Wok,false
+
+
+
+92,Coconut Rice,South Indian,Main Course,4.3,120,https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&h=300&fit=crop,Steamed rice mixed with fresh grated coconut seasoned with mustard and curry leaves,Madras Kitchen,true
+
+
+
+97,Prawn Biryani,Coastal,Main Course,4.7,360,https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&h=300&fit=crop,Fragrant basmati rice layered with spiced prawns cooked coastal dum style,Coastal Bites,false
+98,Chicken Quesadilla,Mexican,Fast Food,4.4,220,https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400&h=300&fit=crop,Grilled flour tortilla stuffed with seasoned chicken salsa and melted cheese,Taco Town,false
+99,Bean Burrito,Mexican,Fast Food,4.2,200,https://images.unsplash.com/photo-1561651823-34feb02250e4?w=400&h=300&fit=crop,Flour tortilla wrapped with spiced beans rice cheese salsa and sour cream,Taco Town,true
+100,Nachos,Mexican,Snacks,4.3,180,https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?w=400&h=300&fit=crop,Tortilla chips topped with melted cheese jalapenos salsa and guacamole,Taco Town,true
+101,Chocolate Lava Cake,Dessert,Dessert,4.9,160,https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=400&h=300&fit=crop,Warm chocolate cake with a gooey molten center dusted with powdered sugar and served with ice cream,Sweet Spot,true
+102,Red Velvet Cake,Dessert,Dessert,4.8,180,https://images.unsplash.com/photo-1586788680434-30d324b2d46f?w=400&h=300&fit=crop,Moist layered red velvet sponge with velvety cream cheese frosting and red crumbs,Cake Studio,true
+103,Blueberry Cheesecake,Dessert,Dessert,4.8,200,https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=400&h=300&fit=crop,Creamy New York style cheesecake on a buttery graham crust topped with fresh blueberry compote,Cake Studio,true
+104,Mango Cheesecake,Dessert,Dessert,4.7,190,https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=400&h=300&fit=crop,Chilled no-bake cheesecake with Alphonso mango puree on a biscuit base,Cake Studio,true
+105,Chocolate Truffle Cake,Dessert,Dessert,4.9,220,https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop,Rich dark chocolate ganache cake layered with chocolate mousse and chocolate shavings,Cake Studio,true
+106,Strawberry Shortcake,Dessert,Dessert,4.6,170,https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=400&h=300&fit=crop,Fluffy vanilla sponge layered with fresh strawberries and whipped cream,Cake Studio,true
+107,Black Forest Cake,Dessert,Dessert,4.7,200,https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=400&h=300&fit=crop,Chocolate sponge soaked in cherry syrup layered with whipped cream and cherries,Cake Studio,true
+
+109,Pineapple Pastry,Dessert,Dessert,4.5,80,https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=300&fit=crop,Soft sponge layered with pineapple cream and chunks topped with a pineapple slice,Sweet Spot,true
+
+111,Creme Brulee,Dessert,Dessert,4.8,180,https://images.unsplash.com/photo-1470324161839-ce2bb6fa6bc3?w=400&h=300&fit=crop,Silky vanilla custard with a perfectly caramelized sugar crust cracked at the table,Cafe Corner,true
+112,Waffles with Nutella,Dessert,Dessert,4.7,160,https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=400&h=300&fit=crop,Crispy golden Belgian waffles smothered with Nutella fresh strawberries and powdered sugar,Sweet Spot,true
+113,Pancake Stack,Dessert,Dessert,4.6,150,https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=300&fit=crop,Fluffy American pancakes stacked high with maple syrup butter and seasonal berries,Cafe Corner,true
+
+115,Apple Crumble,Dessert,Dessert,4.7,150,https://images.unsplash.com/photo-1568571780765-9276ac8b75a2?w=400&h=300&fit=crop,Spiced cinnamon apple filling with a buttery oat and brown sugar crumble topping served warm,Cafe Corner,true
+
+
+
+119,Mango Kulfi,Indian Dessert,Dessert,4.8,100,https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=400&h=300&fit=crop,Creamy dense frozen dessert with Alphonso mango puree pistachios and cardamom,Sweet Spot,true
+
+121,Fresh Mango Juice,Beverages,Drinks,4.8,90,https://images.unsplash.com/photo-1546173159-315724a31696?w=400&h=300&fit=crop,Freshly squeezed Alphonso mango juice chilled and served without preservatives,Juice Junction,true
+
+124,Pineapple Juice,Beverages,Drinks,4.5,80,https://images.unsplash.com/photo-1589733955941-5eeaf752f6dd?w=400&h=300&fit=crop,Sweet tangy fresh pineapple juice served cold with a pinch of black salt,Juice Junction,true
+125,Mixed Fruit Juice,Beverages,Drinks,4.6,100,https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=400&h=300&fit=crop,Blend of seasonal fruits including apple orange pineapple and grapes served fresh,Juice Junction,true
+126,Sugarcane Juice,Beverages,Drinks,4.7,50,https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400&h=300&fit=crop,Freshly pressed sugarcane juice with ginger lemon and mint served ice cold,Street Bites,true
+
+128,Rose Milk,Beverages,Drinks,4.6,70,https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=400&h=300&fit=crop,Chilled milk sweetened with rose syrup topped with sabja seeds and served cold,Sweet Spot,true
+
+130,Chocolate Milkshake,Beverages,Drinks,4.8,120,https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&h=300&fit=crop,Thick creamy milkshake blended with chocolate ice cream chocolate syrup and milk,Sweet Spot,true
+131,Virgin Mojito,Beverages,Drinks,4.6,110,https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=300&fit=crop,Refreshing mocktail with fresh mint lime juice sugar syrup and soda water on ice,Cafe Corner,true
+132,Blue Lagoon,Beverages,Drinks,4.5,120,https://images.unsplash.com/photo-1560508180-03f285f67ded?w=400&h=300&fit=crop,Vibrant blue mocktail with blue curacao syrup lemon juice and sparkling water,Cafe Corner,true
+133,Iced Lemon Tea,Beverages,Drinks,4.4,80,https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=300&fit=crop,Chilled black tea with fresh lemon juice sugar and ice served with mint sprig,Cafe Corner,true
+134,Avocado Smoothie,Beverages,Drinks,4.5,140,https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=400&h=300&fit=crop,Creamy blended avocado with banana honey and milk for a rich nutritious smoothie,Juice Junction,true
+135,Berry Blast Smoothie,Beverages,Drinks,4.6,130,https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=400&h=300&fit=crop,Blended mix of strawberry blueberry and raspberry with yogurt and honey,Juice Junction,true
+136,Guava Juice,Beverages,Drinks,4.5,70,https://images.unsplash.com/photo-1546173159-315724a31696?w=400&h=300&fit=crop,Freshly blended pink guava juice with a hint of black salt and chilled ice,Juice Junction,true
+137,Carrot Ginger Juice,Beverages,Drinks,4.4,80,https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=400&h=300&fit=crop,Freshly juiced carrots with a kick of ginger lemon and a pinch of turmeric,Juice Junction,true
+138,Kiwi Lemonade,Beverages,Drinks,4.6,100,https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400&h=300&fit=crop,Fresh kiwi blended with lemon juice sugar syrup and chilled sparkling water,Cafe Corner,true
+139,Vanilla Soft Serve,Dessert,Dessert,4.5,80,https://images.unsplash.com/photo-1488900128323-21503983a07e?w=400&h=300&fit=crop,Creamy soft-serve vanilla ice cream swirled in a cone with a crispy wafer,Sweet Spot,true
+140,Strawberry Sundae,Dessert,Dessert,4.6,120,https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=300&fit=crop,Scoops of strawberry ice cream layered with fresh berries strawberry sauce and whipped cream,Sweet Spot,true
+141,Hot Chocolate,Beverages,Drinks,4.7,110,https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?w=400&h=300&fit=crop,Rich velvety hot chocolate made with premium cocoa topped with marshmallows and cream,Cafe Corner,true
+
+143,Matcha Latte,Beverages,Drinks,4.5,150,https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=400&h=300&fit=crop,Japanese ceremonial grade matcha whisked with steamed oat milk and honey,Cafe Corner,true
+144,Caramel Frappe,Beverages,Drinks,4.7,160,https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop,Blended iced coffee with caramel syrup milk whipped cream and caramel drizzle,Cafe Corner,true
+145,Chocolate Chip Cookie,Dessert,Dessert,4.5,60,https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&h=300&fit=crop,Freshly baked chewy chocolate chip cookies warm from the oven with melty chocolate,Sweet Spot,true
+146,Macarons,Dessert,Dessert,4.7,180,https://images.unsplash.com/photo-1558326567-98ae2405596b?w=400&h=300&fit=crop,Delicate French almond meringue cookies sandwiched with flavored ganache in assorted colors,Cake Studio,true
+147,Donuts,Dessert,Dessert,4.5,100,https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&h=300&fit=crop,Fluffy ring donuts glazed with chocolate strawberry or classic sugar icing,Sweet Spot,true
+148,Eclair,Dessert,Dessert,4.6,120,https://images.unsplash.com/photo-1623246123320-0d6636755796?w=400&h=300&fit=crop,Choux pastry filled with vanilla cream and topped with a shiny chocolate glaze,Cake Studio,true
+149,Muffins,Dessert,Dessert,4.4,80,https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=400&h=300&fit=crop,Soft blueberry or chocolate chip muffins baked golden with a domed top,Sweet Spot,true
+150,Paan Ice Cream,Indian Dessert,Dessert,4.6,110,https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=400&h=300&fit=crop,Unique betel leaf flavored ice cream with gulkand and fennel seeds,Sweet Spot,true

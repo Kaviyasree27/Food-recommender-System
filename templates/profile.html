@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8"/>
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0"/>
+
+  <title>FoodieAI – Profile</title>
+
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com"/>
+
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet"/>
+
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"/>
+
+  <style>
+
+    :root {
+
+      --orange: #FC8019;
+      --red: #E23744;
+      --dark: #1C1C1C;
+      --gray: #686B78;
+      --light: #F5F5F5;
+      --border: #E8E8E8;
+      --green: #60B246;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+
+      background: #F5F5F5;
+
+      min-height: 100vh;
+
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    /* NAVBAR */
+
+    .navbar {
+
+      background: white;
+
+      border-bottom: 1px solid #eee;
+    }
+
+    .nav-inner {
+
+      max-width: 1200px;
+
+      margin: auto;
+
+      padding: 18px 24px;
+
+      display: flex;
+
+      align-items: center;
+    }
+
+    .nav-logo {
+
+      font-family: 'Bricolage Grotesque', sans-serif;
+
+      font-size: 1.9rem;
+
+      font-weight: 800;
+
+      color: var(--orange);
+
+      text-decoration: none;
+    }
+
+    .nav-actions {
+
+      margin-left: auto;
+    }
+
+    .nav-btn {
+
+      padding: 10px 20px;
+
+      border-radius: 12px;
+
+      border: 1px solid var(--border);
+
+      background: white;
+
+      text-decoration: none;
+
+      color: var(--dark);
+
+      font-weight: 600;
+
+      transition: .2s;
+    }
+
+    .nav-btn:hover {
+
+      background: #fafafa;
+    }
+
+    /* HERO */
+
+    .profile-hero {
+
+      background:
+      linear-gradient(135deg, #FC8019, #E23744);
+
+      padding: 55px 0;
+    }
+
+    .container {
+
+      max-width: 1200px;
+
+      margin: auto;
+
+      padding: 0 24px;
+    }
+
+    .profile-top {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 24px;
+    }
+
+    .avatar {
+
+      width: 90px;
+
+      height: 90px;
+
+      border-radius: 50%;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      background: {{ user.avatar_color }};
+
+      color: white;
+
+      font-size: 2.2rem;
+
+      font-weight: 800;
+
+      font-family: 'Bricolage Grotesque', sans-serif;
+
+      border: 4px solid rgba(255,255,255,.35);
+    }
+
+    .profile-name h1 {
+
+      color: white;
+
+      font-size: 2rem;
+
+      font-family: 'Bricolage Grotesque', sans-serif;
+
+      font-weight: 800;
+    }
+
+    .profile-name p {
+
+      color: rgba(255,255,255,.85);
+
+      margin-top: 6px;
+
+      font-size: .95rem;
+    }
+
+    /* CONTENT */
+
+    .profile-content {
+
+      padding: 50px 0;
+    }
+
+    .settings-card {
+
+      background: white;
+
+      max-width: 550px;
+
+      border-radius: 20px;
+
+      padding: 32px;
+
+      box-shadow:
+      0 4px 18px rgba(0,0,0,.06);
+    }
+
+    .settings-card h3 {
+
+      font-family: 'Bricolage Grotesque', sans-serif;
+
+      font-size: 1.3rem;
+
+      margin-bottom: 24px;
+
+      color: var(--dark);
+    }
+
+    .field {
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 8px;
+
+      margin-bottom: 18px;
+    }
+
+    .field label {
+
+      font-size: .9rem;
+
+      font-weight: 600;
+
+      color: var(--gray);
+    }
+
+    .field input {
+
+      padding: 14px 16px;
+
+      border-radius: 12px;
+
+      border: 1.5px solid var(--border);
+
+      background: var(--light);
+
+      font-size: .95rem;
+
+      outline: none;
+
+      transition: .2s;
+    }
+
+    .field input:focus {
+
+      border-color: var(--orange);
+
+      background: white;
+
+      box-shadow:
+      0 0 0 3px rgba(252,128,25,.12);
+    }
+
+    .field input[readonly] {
+
+      opacity: .7;
+
+      cursor: not-allowed;
+    }
+
+    .btn-save {
+
+      padding: 14px 28px;
+
+      border: none;
+
+      border-radius: 12px;
+
+      background: var(--orange);
+
+      color: white;
+
+      font-weight: 700;
+
+      font-size: .95rem;
+
+      cursor: pointer;
+
+      transition: .2s;
+    }
+
+    .btn-save:hover {
+
+      background: #fb6f00;
+
+      transform: translateY(-1px);
+    }
+
+    .logout-btn {
+
+      margin-top: 18px;
+
+      display: inline-block;
+
+      padding: 12px 24px;
+
+      border-radius: 12px;
+
+      background: #FFF0F0;
+
+      color: var(--red);
+
+      text-decoration: none;
+
+      font-weight: 700;
+
+      transition: .2s;
+    }
+
+    .logout-btn:hover {
+
+      background: #ffe1e1;
+    }
+
+    .save-msg {
+
+      margin-left: 12px;
+
+      color: var(--green);
+
+      font-size: .9rem;
+
+      opacity: 0;
+
+      transition: .3s;
+    }
+
+    .save-msg.show {
+
+      opacity: 1;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav class="navbar">
+
+    <div class="nav-inner">
+
+      <a href="/"
+         class="nav-logo">
+
+        🍜 FoodieAI
+
+      </a>
+
+      <div class="nav-actions">
+
+        <a href="/"
+           class="nav-btn">
+
+          ← Back to Home
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+
+  <div class="profile-hero">
+
+    <div class="container">
+
+      <div class="profile-top">
+
+        <div class="avatar">
+
+          {{ user.full_name[0].upper()
+          if user.full_name
+          else user.username[0].upper() }}
+
+        </div>
+
+        <div class="profile-name">
+
+          <h1>
+
+            {{ user.full_name or user.username }}
+
+          </h1>
+
+          <p>
+
+            @{{ user.username }} · {{ user.email }}
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- PROFILE CONTENT -->
+
+  <div class="profile-content">
+
+    <div class="container">
+
+      <div class="settings-card">
+
+        <h3>Edit Profile</h3>
+
+        <div class="field">
+
+          <label>Username</label>
+
+          <input type="text"
+                 value="{{ user.username }}"
+                 readonly/>
+
+        </div>
+
+        <div class="field">
+
+          <label>Email</label>
+
+          <input type="text"
+                 value="{{ user.email }}"
+                 readonly/>
+
+        </div>
+
+        <div class="field">
+
+          <label>Full Name</label>
+
+          <input type="text"
+                 id="editFullName"
+                 value="{{ user.full_name }}"
+                 placeholder="Your full name"/>
+
+        </div>
+
+        <div class="field">
+
+          <label>Phone Number</label>
+
+          <input type="text"
+                 id="editPhone"
+                 value="{{ user.phone }}"
+                 placeholder="+91 XXXXX XXXXX"/>
+
+        </div>
+
+        <button class="btn-save"
+                onclick="saveProfile()">
+
+          Save Changes
+
+        </button>
+
+        <span class="save-msg"
+              id="saveMsg">
+
+          ✓ Saved!
+
+        </span>
+
+        <br>
+
+        <a href="/logout"
+           class="logout-btn">
+
+          Logout
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+<script>
+
+async function saveProfile() {
+
+  const full_name =
+  document.getElementById('editFullName').value.trim();
+
+  const phone =
+  document.getElementById('editPhone').value.trim();
+
+  try {
+
+    const res =
+    await fetch('/api/profile/update', {
+
+      method: 'POST',
+
+      headers: {
+        'Content-Type': 'application/json'
+      },
+
+      body: JSON.stringify({
+        full_name,
+        phone
+      })
+    });
+
+    const data = await res.json();
+
+    if (data.success) {
+
+      const msg =
+      document.getElementById('saveMsg');
+
+      msg.classList.add('show');
+
+      setTimeout(() => {
+        msg.classList.remove('show');
+      }, 2500);
+    }
+
+  } catch(err) {
+
+    console.error(err);
+  }
+}
+
+</script>
+
+</body>
+</html>
